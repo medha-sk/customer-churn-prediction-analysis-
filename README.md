@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes customer churn patterns using Python, SQL, exploratory data analysis and machine learning. The objective is to identify customer characteristics associated with churn and evaluate classification models.
+This project analyses customer churn patterns using Python, SQL, exploratory data analysis and machine learning. The objective is to identify customer characteristics associated with churn and evaluate classification models.
 
 ## Dataset
 
@@ -38,7 +38,7 @@ This project analyzes customer churn patterns using Python, SQL, exploratory dat
 
 ## Exploratory Data Analysis
 
-Explored customer churn patterns using visualizations and statistical summaries, including:
+Explored customer churn patterns using visualisations and statistical summaries, including:
 
 - Churn distribution
 - Contract type versus churn
@@ -71,10 +71,9 @@ Logistic Regression achieved the best results among the evaluated models. Howeve
 
 ## Feature Importance Analysis
 
-The following visualization presents the top 10 features based on the absolute magnitude of their Logistic Regression coefficients.
+The following visualisation presents the top 10 features based on the absolute magnitude of their Logistic Regression coefficients.
 
-![Feature Importance](images/
-feature_importance.png)
+![Feature Importance](images/feature_importance.png)
 
 ### Key Observations
 
