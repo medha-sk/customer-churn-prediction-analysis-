@@ -60,7 +60,19 @@ These findings represent model-estimated associations and do not establish causa
 
 This project provided practical experience in data analysis, SQL querying, data visualization, machine learning and model evaluation. It demonstrates an end-to-end analytical workflow, from raw customer data to business-oriented insights.
 
+## Feature Importance Analysis
+
+The following visualization shows the top 10 features and their
+Logistic Regression coefficients.
+
+![Feature Importance](images/feature_importance.png)
+
+
+
+
 ## Author
 **Medha Shankari K**
 
 B.E. Computer Science and Engineering | 2027
+
+
