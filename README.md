@@ -73,7 +73,7 @@ Logistic Regression achieved the best results among the evaluated models. Howeve
 
 The following visualisation presents the top 10 features based on the absolute magnitude of their Logistic Regression coefficients.
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](feature_importance.png)
 
 ### Key Observations
 
